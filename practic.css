@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav{
+    background-color: black;
+    height: 50px;
+    display: flex;
+    text-align: center;
+}
+
+
+.nav a{
+    color: white;
+    text-decoration: none;
+    margin-top: 10px;
+    
+    
+    margin: 10px;
+    
+}
+
+a:hover{
+    font-size: bold(white);
+    transform: scale(1.1);
+}
+
+.bi {
+    
+    margin: 7px;
+    font-size: 25px;
+    color: white;
+}
+
+.bi:hover{
+    transform: scale(1.1);
+}
+
+.sidenav{
+    margin-top: 50px;
+    background-color: black;
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    display: none;
+}
+
+.sidenav a{
+text-decoration: none;
+margin-left: 10px;
+display: block;
+
+}
+#chk:checked ~ .sidenav{
+    display: block;
+}
+
+.container{
+display: flex;
+gap: 10px;
+}
+.grid{
+  
+    display: grid;
+   
+}
